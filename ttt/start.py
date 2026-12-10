@@ -43,6 +43,7 @@ if __name__ == "__main__":
     print(f"X: {player1.score}")
     print(f"O: {player2.score}")
 
+# krai 
 
 # TODO: finish make_move
 # TODO: finish print_board
